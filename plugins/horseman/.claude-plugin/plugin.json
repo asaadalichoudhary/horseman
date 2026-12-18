@@ -1,0 +1,7 @@
+{
+  "name": "horseman",
+  "version": "1.0.0",
+  "description": "A personal collection of engineering skills for refining code: remove sloppy code, improve the architecture, and check changes before they ship.",
+  "repository": "https://github.com/asaadalichoudhary/horseman",
+  "license": "MIT"
+}

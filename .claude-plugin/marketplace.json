@@ -1,0 +1,16 @@
+{
+  "name": "horseman",
+  "owner": {
+    "name": "asaadalichoudhary",
+    "url": "https://github.com/asaadalichoudhary/horseman"
+  },
+  "description": "A personal collection of engineering skills for refining code.",
+  "plugins": [
+    {
+      "name": "horseman",
+      "source": "./plugins/horseman",
+      "description": "Remove sloppy code, improve the architecture, and check changes before they ship.",
+      "category": "development"
+    }
+  ]
+}
